@@ -11,4 +11,13 @@ This image was added from the repository:
 
 ![Sunbird](https://github.com/2b-x2b/check-wiki/blob/main/Sunbird.jpg)
 
+These are links:
+
+[Udemy](https://www.udemy.com/)
+
+[ronel4ie@gmail.com](mailto:ronel4ie@gmail.com )
+
+
+
+
 
