@@ -1,21 +1,31 @@
+# Table of Contents
+1. [This is a Title](#This-is-a-title)
+1. [This is a Sub-title](#This-is-a-Sub-title)
+
+
 # This is a Title
 ## This a Sub-title
-This is the text of the document
+
+* This is the text of the document
 
 This is a table:
 | column 1 | column 2 | column 3 |
 ---|---|---
 | This is the content in column 1 | ... and in column 2 | ... and in column 3 |
 
-This image was added from the repository:
+* This image was added from the repository:
 
 ![Sunbird](https://github.com/2b-x2b/check-wiki/blob/main/Sunbird.jpg)
 
-These are links:
+* These are links:
 
 [Udemy](https://www.udemy.com/)
 
-[ronel@gmail.com](mailto:ronel4ie@gmail.com )
+[ronel@gmail.com](mailto:ronel@gmail.com )
+
+
+
+
 
 
 
