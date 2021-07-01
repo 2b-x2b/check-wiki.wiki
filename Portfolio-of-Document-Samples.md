@@ -15,7 +15,7 @@ These are links:
 
 [Udemy](https://www.udemy.com/)
 
-[ronel4ie@gmail.com](mailto:ronel4ie@gmail.com )
+[ronel@gmail.com](mailto:ronel4ie@gmail.com )
 
 
 
