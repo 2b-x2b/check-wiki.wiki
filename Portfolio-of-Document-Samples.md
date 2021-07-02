@@ -2,7 +2,7 @@
 1. [This is a Title](#This-is-a-title)
 1. [This is a Sub-title](#This-is-a-Sub-title)
 1. [This is another Sub-title](#This-is-another-Sub-title)
-
+1. [Exercise](#Exercise)
 
 
 # This is a Title
