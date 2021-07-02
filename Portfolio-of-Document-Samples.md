@@ -35,7 +35,25 @@ This is a table:
       </a>
 </div>
 
+# Exercise:  Explain to Grandmother how to use the calculator app
 
+## What the app is used for
+
+The calculator app allows people to do math operations more easily. The basic operations are:
+* add
+* subtract
+* multiply
+* divide
+
+It can also do more complex calculations.
+
+## How to calculate the amount due
+
+1. Enter the price of the coffee ($1)
+2. Press +
+3. Enter the price of the sandwich ($2)
+4. Press =
+5. View the amount on the screen
 
 
 
