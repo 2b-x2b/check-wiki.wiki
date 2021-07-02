@@ -55,7 +55,7 @@ It can also do more complex calculations.
 4. Press =
 5. View the amount on the screen
 
-
+![CalculatorApp](https://github.com/2b-x2b/check-wiki/blob/main/calculator.png)
 
 
 
