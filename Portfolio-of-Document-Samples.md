@@ -53,7 +53,7 @@ It can also do more complex calculations.
 2. Press +
 3. Enter the price of the sandwich ($2)
 4. Press =
-5. View the amount on the screen
+5. View the total due on the screen
 
 ![CalculatorApp](https://github.com/2b-x2b/check-wiki/blob/main/calculator.png)
 
